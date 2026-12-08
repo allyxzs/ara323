@@ -139,7 +139,7 @@ int cmdDemo() {
     for (int n = 0; n < 8; ++n) sen.push_back(std::sin(2.0 * kPi * n / 8.0));
     Spectrum X = fft(sen);
     std::vector<double> mags = magnitude(X);
-    std::cout << "Seno sin(2 pi n / 8), N = 8 — magnitudes |X[k]|: \n  ";
+    std::cout << "Seno sin(2 pi n / 8), N = 8 — magnitudes |X[k]|:\n  ";
     for (size_t k = 0; k < mags.size(); ++k) {
         std::cout << "X[" << k << "]=" << fmt(mags[k]) << "  ";
     }
